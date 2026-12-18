@@ -1,0 +1,6 @@
+{
+  "name": "DD-3T ANDROID",
+  "description": "BOSS DD-3T Digital Delay guitar pedal replica with Web Audio DSP, pedal size lock, audio/video echo export (WAV/MP3/MP4), tap tempo, and offline operation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
